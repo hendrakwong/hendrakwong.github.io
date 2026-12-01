@@ -15,13 +15,28 @@ const Hero: React.FC = () => {
           </div>
           
           <div className="md:w-2/3 text-center md:text-left">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 dark:text-white mb-4 leading-tight">
-              Human Leadership Engineering
+            <p className="text-xs md:text-sm font-semibold tracking-widest uppercase text-blue-600 dark:text-blue-400 mb-3">
+              Engineering Manager · Senior EM · Staff+
+            </p>
+            <h1 className="text-3xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4 leading-tight">
+              Building resilient platforms, high-performing teams, and scalable engineering systems.
             </h1>
             
-            <h2 className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-              Software Engineer & Engineering Leader | Advancing Human Productivity Through Technology | Passionate Coach & Mentor
-            </h2>
+            <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+              15+ years in software engineering and 7+ years leading distributed teams across workforce management, background checks, compliance, enterprise IAM, and life sciences automation.
+            </p>
+
+            <div className="flex flex-wrap justify-center md:justify-start gap-2.5 mb-7">
+              <span className="px-3 py-1 text-xs md:text-sm font-medium rounded-full bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-200">
+                9,400+ Orgs · 500K+ Identities
+              </span>
+              <span className="px-3 py-1 text-xs md:text-sm font-medium rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-200">
+                $120M+ Revenue Migrated
+              </span>
+              <span className="px-3 py-1 text-xs md:text-sm font-medium rounded-full bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-200">
+                80% Faster Onboarding
+              </span>
+            </div>
             
             <div className="flex justify-center md:justify-start space-x-6 mb-8">
               <a 

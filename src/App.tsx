@@ -11,7 +11,7 @@ import Footer from './components/Footer';
 function App() {
   useEffect(() => {
     // Update document title
-    document.title = "Hendra Wong | Software Engineer & Engineering Leader";
+    document.title = "Hendra Wong | Engineering Manager & Technical Leader";
     
     // Implement smooth scrolling for anchor links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {

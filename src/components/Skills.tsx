@@ -3,28 +3,28 @@ import SkillCategory from './SkillCategory';
 
 const skillCategories = [
   {
-    title: 'Programming Languages',
-    skills: ['C#', 'JavaScript', 'TypeScript', 'Python', 'Java', 'Ruby', 'Go']
+    title: 'Architecture & Infrastructure',
+    skills: ['Distributed Systems', 'Microservices', 'AWS / Cloud-Native', 'API Performance', 'Enterprise IAM (Okta, SAML, OIDC, SCIM)']
   },
   {
-    title: 'Frameworks/Libraries',
-    skills: ['.NET', '.NET Core', 'Node.js', 'React', 'Angular', 'Express', 'Flask', 'Ruby on Rails', 'Sinatra']
+    title: 'Deployment & Enablement',
+    skills: ['CI/CD Velocity', 'Docker & Kubernetes', 'Feature Flagging', 'Observability (DataDog)', 'Developer Tooling']
   },
   {
-    title: 'Databases',
-    skills: ['PostgreSQL', 'MongoDB', 'MySQL', 'SQL Server', 'Redis']
+    title: 'Product, UI/UX & Mobile',
+    skills: ['React & TypeScript', 'Mobile Applications', 'Design-Engineering Collaboration', 'High-Usability UX', 'Lab & Workflow Automation']
   },
   {
-    title: 'Cloud Platforms',
-    skills: ['AWS', 'Azure', 'GCP']
+    title: 'Languages & Frameworks',
+    skills: ['TypeScript / Node.js', 'C# / .NET Core', 'Python / Flask', 'Ruby / Rails / Sinatra', 'Go / Java']
   },
   {
-    title: 'Tools/Methodologies',
-    skills: ['Docker', 'Kubernetes', 'CI/CD', 'Agile', 'Scrum', 'Git', 'Feature Flagging', 'Observability', 'Monitoring']
+    title: 'Data & Storage',
+    skills: ['PostgreSQL', 'SQL Server', 'MySQL', 'MongoDB', 'Redis']
   },
   {
-    title: 'Leadership & Management',
-    skills: ['Team Leadership', 'Project Management', 'Agile Coaching', 'Mentorship', 'Strategic Planning']
+    title: 'Engineering Leadership',
+    skills: ['Scaling Distributed Teams', 'Hiring & Mentorship', 'Cross-Functional Execution', 'Agile Delivery', 'Technical Strategy']
   }
 ];
 
