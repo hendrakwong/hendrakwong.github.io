@@ -12,7 +12,7 @@ const Contact: React.FC = () => {
           
           <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md dark:shadow-gray-900/50 p-8">
             <p className="text-lg text-gray-600 dark:text-gray-300 mb-6 text-center">
-              I'm always open to discussing new projects, opportunities, or how I can help your team succeed.
+              Open to <strong>Engineering Manager, Senior EM, and Staff+</strong> opportunities (Remote or SF Bay Area), as well as select <strong>advisory and consulting</strong> engagements.
             </p>
             
             <div className="flex justify-center">
